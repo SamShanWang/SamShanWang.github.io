@@ -12,35 +12,34 @@ permalink: /en/myledger
     
 [![Download on the App Store](https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1754870400 "Download on the App Store")](https://apps.apple.com/us/app/gnucash-helper-manage-money/id6738621485?itscg=30200&itsct=apps_box_badge&mttnsubad=6738621485)
 
-MyLedger – Double-Entry Personal Finance
+MyLedger – Double-Entry Finance
 
 The Ultimate GnuCash Mobile Companion & Standalone Tracker
 
-Take complete control of your wealth with MyLedger, a professional personal financial accounting app built on formal double-entry accounting principles. Whether you need a powerful mobile extension for GnuCash desktop software or a robust standalone money manager, MyLedger delivers precision, clarity, and control right to your pocket.
+Take full control of your finances with MyLedger, a personal and small-business financial-accounting app built on formal double-entry accounting principles. Whether you need a powerful mobile companion for GnuCash desktop software or a robust standalone money manager, MyLedger puts precision, clarity, and control right in your pocket.
 			
 **💡 Why Choose MyLedger?**
-1. No Data Lock-In: Your financial records belong entirely to you, fully compatible with GnuCash standards.
-2. On-The-Go Efficiency: Fast, streamlined transaction entry interface optimized for mobile workflows.
-3. Privacy-Focused: Your financial data stays local and secure—no unnecessary cloud syncing or tracking.
+1. No Data Lock-In: Your financial records belong entirely to you. Fully compatible with GnuCash standards.
+2. Privacy-First: Your financial data stays local and secure. No forced cloud sync. No tracking.
 
 **🚀 Key Features**
 1. Seamless GnuCash Integration
-    1. Import your desktop .gnucash files directly into your mobile device.
-    2. Record transactions on-the-go and export data back to desktop seamlessly.
-    3. Enjoy 100% data compatibility with standard GnuCash formats.
+    1. Import desktop .gnucash files  straight to your phone.
+    2. Record transactions on-the-go and export back to GnuCash.
+    3. Full compatibility with standard GnuCash formats.
 2. Professional Double-Entry Bookkeeping
-    1. Track bank accounts, stocks, investments, liabilities, incomes, and expenses with precision.
-    2. Maintain absolute accuracy with strict, formal double-entry accounting rules.
+    1. Strict double-entry accounting keeps every balance accurate.
+    2. Track bank accounts, stocks, investments, income, and expenses etc.
 3. Flexible Standalone Mode
-    1. Can work completely independently, without relying on the GnuCash desktop software.
-    2. Smoothly export data to open in desktop GnuCash whenever you need advanced features of GnuCash (like the reporting features).
+    1. Can work completely independently—no GnuCash desktop software required.
+    2. Export data anytime to use GnuCash advanced desktop features like detailed reporting.
 4. Smart Budget Management
-    1. Plan your financial goals for a given period.
-    2. Compare actual spending against planned transactions in real-time.
+    1. Set financial goals for any period.
+    2. Compare actual spending against your budget in real time.
 5. Visual Analytics & Insights
-    1. Gain instant clarity with beautiful, easy-to-understand charts and graphs.
-    2. Track your biggest cash drains instantly with a dedicated Top Expenses visualization.
-    3. Monitor your profitability over time by clearly viewing your net profit.
-    4. Evaluate your overall wealth trajectory at a glance with live net worth tracking.
+    1. Understand your money at a glance with clear, easy-to-read charts.
+    2. Spot your top expenses with a dedicated view.
+    3. Track your net profit over time.
+    4. Watch your net worth change in real time.
 
-Download MyLedger today and unlock professional-grade financial tracking wherever you go!
+Download MyLedger and get professional-grade financial tracking—wherever you go.
