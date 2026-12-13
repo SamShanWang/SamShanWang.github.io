@@ -23,7 +23,7 @@ permalink: /en/myledger/faq
 
 ## What is the relationship between 'MyLedger App' and 'GnuCash Desktop Software'?
 1. MyLedger is a companion mobile app for GnuCash (desktop software) . You can import the data from GnuCash, and record transactions on-the-go in the app, and later export the data into GnuCash.
-2. MyLedger can also serve as a standalone personal finance app without using the GnuCash software. It tracks bank accounts, stocks, liabilities, incomes and expenses etc. It is based on formal double-entry accounting principles. When you need the powerful features of GnuCash (like the reporting feature), you can export data as a GnuCash file and open it with GnuCash.
+2. MyLedger can also serve as a standalone finance app without using the GnuCash software. It tracks bank accounts, stocks, liabilities, incomes and expenses etc. It is based on formal double-entry accounting principles. When you need the powerful features of GnuCash (like the reporting feature), you can export data as a GnuCash file and open it with GnuCash.
 3. MyLedger and GnuCash use the same concept. If you are familiar with using GnuCash, you will also be familiar with using MyLedger. If you are not familiar with Guncash, please refer to: [GnuCash Manual](https://www.gnucash.org/viewdoc.phtml?rev=5&lang=C&doc=help) and [GnuCash Tutorial and Concepts Guide](https://www.gnucash.org/viewdoc.phtml?rev=5&lang=C&doc=guide)
 
 ## How does 'MyLedger App' work in conjunction with 'GnuCash Desktop Software'?
@@ -31,7 +31,7 @@ As shown in the figure below,
 1. The 'File.gnucash' file can serve as an exchange file between 'MyLedger App' and 'GnuCash Desktop Software'.
     1. Edit 'File.gnucash' using 'GnuCash Desktop Software'; 
     2. Import data from 'File.gnucash' using 'MyLedger App'; 
-    3. Use 'MyLedger App' to record personal financial information anytime, anywhere; 
+    3. Use 'MyLedger App' to record financial information anytime, anywhere; 
     4. Export data to 'File.gnucash' using 'MyLedger App'; 
     5. Repeat steps a, b, c, and d.
 2. Please be careful to back up your important files frequently.
