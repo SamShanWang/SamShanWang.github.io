@@ -11,8 +11,16 @@ permalink: /en/fallacymemory/help
 # 'Logical Fallacy Memory' Help
 
 ## Contents
+* [How to learn and memorize logical fallacies?](#how-to-learn-and-memorize-logical-fallacies)
 * [Learn Page](#learn-page)
 * [Answer Buttons](#answer-buttons)
+* [Why do "Google" buttons appear in multiple places throughout the app?](#why-do-google-buttons-appear-in-multiple-places-throughout-the-app)
+
+## How to learn and memorize logical fallacies?
+There are three different ways to learn and memorize logical fallacies:
+1. Complete your "Today's Learning Tasks" each day. These are new learning or review assignments automatically scheduled for you by the app, based on a scientific "spaced repetition" algorithm. Completing these tasks allows you to learn and memorize logical fallacies efficiently. 
+2. Choose which fallacies you want to learn.
+3. Locate the specific fallacy you wish to study—either by browsing the "My Fallacies" list or by using the search function—and begin your learning.
 
 ## Learn Page
 Please see Figure 1. This is the 'Learn Page'.
@@ -37,3 +45,9 @@ Figure 2:
 
 Figure 3:
 ![](/assets/images/lfm/FallacyDetail.png)
+
+## Why do "Google" buttons appear in multiple places throughout the app?
+If you find the explanations of the various fallacies in the app a bit difficult to grasp, you can click these "Google" buttons to access external online resources via Google Search, which will help you better understand each fallacy. In particular, you can use Google’s "AI Mode" to leverage AI as an aid in learning about these fallacies.
+
+![](/assets/images/lfm/FallacyDetailForGoogle.png)
+

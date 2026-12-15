@@ -20,3 +20,4 @@ Key Features:
 1. Active Recall Testing: Learn faster by identifying fallacies in real-world scenarios. 
 2. Science-Based Learning: We use Spaced Repetition to hack your memory, ensuring you never forget the most common reasoning errors.  
 3. Personalized Mastery Map: A clear dashboard that shows exactly what you know and where you need more practice.
+4. More than 60 fallacies available for study.
