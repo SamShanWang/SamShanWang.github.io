@@ -12,7 +12,7 @@ permalink: /en/myledger/faq
 
 ## Contents
 * [What is the relationship between 'MyLedger App' and 'GnuCash Desktop Software'?](#what-is-the-relationship-between-myledger-app-and-gnucash-desktop-software)
-* [How does 'MyLedger App' work in conjunction with 'GnuCash Desktop Software'?](#how-does-myledger-app-work-in-conjunction-with-gnucash-desktop-software)
+* [How does MyLedger app work with GnuCash desktop software?](#how-does-myledger-app-work-with-gnucash-desktop-software)
 * [Where can I learn about the basic concepts of double-entry accounting system?](#where-can-i-learn-about-the-basic-concepts-of-double-entry-accounting-system)
 * [How to backup and restore data?](#how-to-backup-and-restore-data)
 * [Help - Account](/en/myledger/account)
@@ -26,17 +26,19 @@ permalink: /en/myledger/faq
 2. MyLedger can also serve as a standalone finance app without using the GnuCash software. It tracks bank accounts, stocks, liabilities, incomes and expenses etc. It is based on formal double-entry accounting principles. When you need the powerful features of GnuCash (like the reporting feature), you can export data as a GnuCash file and open it with GnuCash.
 3. MyLedger and GnuCash use the same concept. If you are familiar with using GnuCash, you will also be familiar with using MyLedger. If you are not familiar with Guncash, please refer to: [GnuCash Manual](https://www.gnucash.org/viewdoc.phtml?rev=5&lang=C&doc=help) and [GnuCash Tutorial and Concepts Guide](https://www.gnucash.org/viewdoc.phtml?rev=5&lang=C&doc=guide)
 
-## How does 'MyLedger App' work in conjunction with 'GnuCash Desktop Software'?
+## How does MyLedger app work with GnuCash desktop software?
 As shown in the figure below, 
-1. The 'File.gnucash' file can serve as an exchange file between 'MyLedger App' and 'GnuCash Desktop Software'.
-    1. Edit 'File.gnucash' using 'GnuCash Desktop Software'; 
-    2. Import data from 'File.gnucash' using 'MyLedger App'; 
-    3. Use 'MyLedger App' to record financial information anytime, anywhere; 
-    4. Export data to 'File.gnucash' using 'MyLedger App'; 
+1. The 'File.gnucash' file (sqlite3 format) can serve as an exchange file between 'MyLedger App' and 'GnuCash Desktop Software'.
+    1. Edit File.gnucash using GnuCash; 
+    2. Import data from File.gnucash using MyLedger; 
+    3. Use MyLedger to record financial information anytime, anywhere; 
+    4. Export data to File.gnucash using MyLedger app; 
     5. Repeat steps a, b, c, and d.
-2. Please be careful to back up your important files frequently.
+2. Please be careful to back up your important .gnucash files frequently.
 
 ![](/assets/images/MyLedger/ConjunctionGc.png)
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/xjldUCiaprE?si=_CfrYXsEO2KiUtvO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- 以下代码有效
 # cccccccc
