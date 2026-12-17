@@ -40,6 +40,8 @@ As shown in the figure below,
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/xjldUCiaprE?si=_CfrYXsEO2KiUtvO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+<iframe width="348" height="756" src="https://www.youtube.com/embed/HIwmXmkbwYI" title="MyLedger GnuCash Companion App: How to use MyLedger app without relying on GnuCash desktop software?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 <!-- 以下代码有效
 # cccccccc
 

@@ -22,6 +22,8 @@ There are three different ways to learn and memorize logical fallacies:
 2. Choose which fallacies you want to learn.
 3. Locate the specific fallacy you wish to study—either by browsing the "My Fallacies" list or by using the search function—and begin your learning.
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/y0Lm8Xlco40?si=wAfnYhBWW3rod6sY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ## Learn Page
 Please see Figure 1. This is the 'Learn Page'.
 1. 'New Fallacies / Day': refers to the number of new fallacies you need to learn each day. You can control the number of new fallacies you need to learn each day by modifying this setting.
