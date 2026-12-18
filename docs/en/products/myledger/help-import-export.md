@@ -15,7 +15,7 @@ permalink: /en/myledger/import-export
 * [How to import data from .gnucash files attached to an email?](#how-to-import-data-from-gnucash-files-attached-to-an-email)
 * [How to export data to .gnucash files stored on cloud storage services like OneDrive?](#how-to-export-data-to-gnucash-files-stored-on-cloud-storage-services-like-onedrive)
 
-<iframe width="348" height="756" src="https://www.youtube.com/embed/HIwmXmkbwYI" title="MyLedger GnuCash Companion App: How to use MyLedger app without relying on GnuCash desktop software?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="349" height="756" src="https://www.youtube.com/embed/e9FTP4d5opo" title="MyLedger GnuCash Companion App: How to import and export .gnucash files in MyLedger app?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## How to import data from .gnucash files stored on cloud storage services like OneDrive?
 1. Tap the '...' on the right side of a .gnucash file.
